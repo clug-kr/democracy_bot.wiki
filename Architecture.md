@@ -1,7 +1,7 @@
 **How To Connect To Slack**
 
 1. Prepare your slack token
-2. Request https://slack.com/api/rtm.start?token=`your_token`
+2. Request `https://slack.com/api/rtm.start?token=your_token`
 3. You'll get a JSON response.
  1. You can prettify it using `https://jsonformatter.curiousconcept.com/`
 4. url property will be of the form `wss://ms123.slack-msgs.com/websocket/8E5...==`
